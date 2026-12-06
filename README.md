@@ -1,7 +1,5 @@
 # Allsabah — Personal Website
 
-# Allsabah — Personal Website
-
 <p align="center">
   <a href="https://allsabah.vercel.app/">
     <img src="https://img.shields.io/badge/Live-Website-black?style=for-the-badge&logo=vercel" alt="Live Website" />
