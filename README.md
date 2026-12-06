@@ -1,6 +1,17 @@
 # Allsabah — Personal Website
 
-\<p align="center">   \<a href="[https://allsabah.vercel.app/](https://allsabah.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live-Website-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Live-Website-black?style=for-the-badge\&logo=vercel)" alt="Live Website" />   \</a>   \<a href="[https://github.com/md-salhe-allsabah/next](https://github.com/md-salhe-allsabah/next)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository" />   \</a>   \<img src="[https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge\&logo=next.js)" alt="Next.js" />   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react)" alt="React" /> \</p>
+# Allsabah — Personal Website
+
+<p align="center">
+  <a href="https://allsabah.vercel.app/">
+    <img src="https://img.shields.io/badge/Live-Website-black?style=for-the-badge&logo=vercel" alt="Live Website" />
+  </a>
+  <a href="https://github.com/md-salhe-allsabah/next">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository" />
+  </a>
+  <img src="https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react" alt="React" />
+</p>
 
 **A personal corner of the internet.** A place to share thoughts, document experiences, explore ideas, and showcase the journey of learning and building software.
 
