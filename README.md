@@ -1,36 +1,139 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Allsabah — Personal Website
+
+\<p align="center">   \<a href="[https://allsabah.vercel.app/](https://allsabah.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live-Website-black?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Live-Website-black?style=for-the-badge\&logo=vercel)" alt="Live Website" />   \</a>   \<a href="[https://github.com/md-salhe-allsabah/next](https://github.com/md-salhe-allsabah/next)">     \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository" />   \</a>   \<img src="[https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge\&logo=next.js)" alt="Next.js" />   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge\&logo=react)" alt="React" /> \</p>
+
+**A personal corner of the internet.** A place to share thoughts, document experiences, explore ideas, and showcase the journey of learning and building software.
+
+🌐 **Live Website:** [https://allsabah.vercel.app/](https://allsabah.vercel.app/)
+
+---
+
+## About
+
+Allsabah is a personal website built with Next.js, designed to bring together personal writing, development experiences, and ideas in one place.
+
+More than just a portfolio, it is a space to document the journey of becoming a better developer — from experimenting with fundamental web technologies to building modern applications.
+
+The website features personal articles, updates, and reflections on software development, technology, and the lessons learned along the way.
+
+## Features
+
+- **Home** — A central place to explore recent posts and updates.
+- **News** — A dedicated section for articles and updates.
+- **About** — Learn more about the person behind the website.
+- **Archived** — Explore previously published content.
+- **Personal Blog** — Share experiences, thoughts, and technical learnings.
+- **Modern Architecture** — Built with Next.js and React.
+- **Responsive Experience** — Designed for browsing across different screen sizes.
+
+## Tech Stack
+
+| Technology                                                            | Purpose                 |
+| --------------------------------------------------------------------- | ----------------------- |
+| [Next.js](https://nextjs.org/)                                        | React framework         |
+| [React](https://react.dev/)                                           | UI library              |
+| [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) | Application development |
+| [Tailwind CSS](https://tailwindcss.com/)                              | Styling                 |
+| [Vercel](https://vercel.com/)                                         | Deployment and hosting  |
 
 ## Getting Started
 
-First, run the development server:
+Want to run the project locally? Follow these steps.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- [Node.js](https://nodejs.org/) (LTS recommended)
+- npm (comes with Node.js)
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/md-salhe-allsabah/next.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd next
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 5. Open in your browser
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Visit:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```text
+http://localhost:3000
+```
 
-## Learn More
+The application will automatically reload as you make changes to the source code.
 
-To learn more about Next.js, take a look at the following resources:
+## Available Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Command         | Description                          |
+| --------------- | ------------------------------------ |
+| `npm run dev`   | Start the development server         |
+| `npm run build` | Build the application for production |
+| `npm run start` | Start the production server          |
+| `npm run lint`  | Run ESLint                           |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project Structure
 
-## Deploy on Vercel
+```text
+next/
+├── app/                # Application routes and UI
+├── data/               # Project data and content
+├── public/             # Static assets
+├── .gitignore
+├── eslint.config.mjs   # ESLint configuration
+├── jsconfig.json
+├── next.config.mjs     # Next.js configuration
+├── package.json
+└── README.md
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is deployed on [Vercel](https://vercel.com/).
+
+To deploy your own instance:
+
+1. Fork or clone this repository.
+2. Import the repository into Vercel.
+3. Configure the project settings if necessary.
+4. Deploy your application.
+
+For more information, visit the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying).
+
+## Philosophy
+
+> Build things. Break things. Learn from things. Repeat.
+
+I believe that becoming a better developer is a continuous process of experimenting, making mistakes, exploring new technologies, and learning through real-world projects.
+
+This website is a reflection of that journey.
+
+## Connect
+
+- **Website:** [allsabah.vercel.app](https://allsabah.vercel.app/)
+- **GitHub:** [@md-salhe-allsabah](https://github.com/md-salhe-allsabah)
+
+---
+
+\<p align="center">
+&#x20; Made with ❤️ and Next.js
+\</p>
